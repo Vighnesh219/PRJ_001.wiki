@@ -28,6 +28,10 @@
 ![](https://cdn.sparkfun.com//assets/parts/8/6/2/6/12043-01.jpg)
 
 
+
+
+
+
 |Project|Objective|Function|Components|
 |-------|---------|--------|----------|
 |**2. FLOOR CLEANING BOT**|To clean the place|It will automatically sense the dirt and cleans it|**HC-SR04 Ultrasonic Sensor** - Used for detecting the distance to an object using sonar. **Motor Driver L298** - controls the speed and direction of DC motors. **Servo Motor SG-90** - it allows to rotate 180  degrees. **BO Motors** - Gives good torque and rpm at lower voltages. **18650-Battery**-Provides energy for the motion of the robot. **Jumpers**- used to interconnect the components of breadboard. **Miscellaneous Components** - Glue gun,Water dripper,Soldering Iron etc.
